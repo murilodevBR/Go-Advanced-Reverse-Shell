@@ -1,10 +1,13 @@
-# 🐚 GoShell - Advanced Reverse Shell
+# 🐚 Go - Advanced Reverse Shell
 
 A powerful, feature-rich reverse shell written in Go with multi-client management, persistent navigation, and cross-platform support.
 
 [![Go Version](https://img.shields.io/badge/Go-1.16+-00ADD8?style=flat&logo=go)](https://golang.org)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](https://github.com)
+
+![Demo](demo/foto.png)
+
 
 ## ⚠️ Legal Disclaimer
 
